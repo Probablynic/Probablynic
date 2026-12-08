@@ -52,7 +52,7 @@
 ###
 
 <p align='left'>
-<img src="https://img.shields.io/badge/Para%20asa%20pud-black?style=for-the-badge" alt="Para asa pud">
+<img src="https://img.shields.io/badge/shibal%20Para%20asa%20pud-black?style=for-the-badge" alt="Para asa pud">
 <img src="https://img.shields.io/badge/Laravel-black?style=for-the-badge&logo=laravel" alt='laravel'>
 <img src="https://img.shields.io/badge/CSS3-black?style=for-the-badge&logo=css3" alt="css">
 <img src="https://img.shields.io/badge/C%23-black?style=for-the-badge&logo=csharp&logoColor=white" alt="C#">
