@@ -3,7 +3,8 @@
 
 <div align="left">
 
-# Tech Stack
+  Tech Stack 
+---
 
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/laravel/laravel-original.svg" height="40" alt="laravel logo" />
 <img width="12" />
