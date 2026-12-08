@@ -52,7 +52,7 @@
 ###
 
 <p align='left'>
-<img src="https://img.shields.io/badge/Para%20asa%20pud-black?style=for-the-badge" alt="Para asa pud">
+<img src="https://img.shields.io/badge/shibal%20-black?style=for-the-badge" alt="Para asa pud">
 <img src="https://img.shields.io/badge/Laravel-black?style=for-the-badge&logo=laravel" alt='laravel'>
 <img src="https://img.shields.io/badge/CSS3-black?style=for-the-badge&logo=css3" alt="css">
 <img src="https://img.shields.io/badge/C%23-black?style=for-the-badge&logo=csharp&logoColor=white" alt="C#">
@@ -63,6 +63,6 @@
 <img src="https://img.shields.io/badge/JavaScript-black?style=for-the-badge&logo=javascript" alt='javascript'>
 <img src="https://img.shields.io/badge/Python-black?style=for-the-badge&logo=python" alt='python'>
 <img src="https://img.shields.io/badge/Figma-black?style=for-the-badge&logo=figma" alt='figma'>
-<img src="https://img.shields.io/badge/PHP-black %20shibal?style=for-the-badge&logo=php" alt='php'>
+<img src="https://img.shields.io/badge/PHP-black?style=for-the-badge&logo=php" alt='php'>
 </p> 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=110&section=footer" width="100%">
