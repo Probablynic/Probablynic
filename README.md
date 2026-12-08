@@ -4,11 +4,9 @@
 <div align="left">
 
 Niecos Apostol
----
-shibal
-
+-
 Tech Stack
----
+-
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/laravel/laravel-original.svg" height="40" alt="laravel logo" />
 <img width="12" />
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" height="40" alt="php logo" />
