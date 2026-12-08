@@ -53,16 +53,16 @@
 
 
 <p align='left'>
-  <img src="https://img.shields.io/badge/shibal%20-black?style=for-the-badge" alt="Para asa pud">
+  <img src="https://img.shields.io/badge/shibal%20-black?style=for-the-badge&logo=git" alt="Para asa pud">
   <img src="https://img.shields.io/badge/Laravel-black?style=for-the-badge&logo=laravel" alt="Laravel">
   <img src="https://img.shields.io/badge/PHP-black?style=for-the-badge&logo=php" alt="PHP">
   <img src="https://img.shields.io/badge/JavaScript-black?style=for-the-badge&logo=javascript" alt="JavaScript">
   <img src="https://img.shields.io/badge/TypeScript-black?style=for-the-badge&logo=typescript" alt="TypeScript">
   <img src="https://img.shields.io/badge/React-black?style=for-the-badge&logo=react" alt="React">
   <img src="https://img.shields.io/badge/HTML5-black?style=for-the-badge&logo=html5" alt="HTML5">
-  <img src="https://img.shields.io/badge/CSS3-black?style=for-the-badge&logo=css3" alt="CSS3">
+  <img src="https://img.shields.io/badge/CSS3-black?style=for-the-badge&logo=git" alt="CSS3">
   <img src="https://img.shields.io/badge/Python-black?style=for-the-badge&logo=python" alt="Python">
-  <img src="https://img.shields.io/badge/C%23-black?style=for-the-badge&logo=csharp&logoColor=white" alt="C#">
+  <img src="https://img.shields.io/badge/C%23-black?style=for-the-badge&logo=git" alt="C#">
   <img src="https://img.shields.io/badge/Composer-black?style=for-the-badge&logo=composer" alt="Composer">
   <img src="https://img.shields.io/badge/Docker-black?style=for-the-badge&logo=docker" alt="Docker">
   <img src="https://img.shields.io/badge/Dart-black?style=for-the-badge&logo=dart" alt="Dart">
@@ -71,7 +71,7 @@
   <img src="https://img.shields.io/badge/RStudio-black?style=for-the-badge&logo=r" alt="RStudio">
   <img src="https://img.shields.io/badge/SQLite-black?style=for-the-badge&logo=sqlite" alt="SQLite">
   <img src="https://img.shields.io/badge/VS_Code-black?style=for-the-badge&logo=git" alt="VS Code">
-  <img src="https://img.shields.io/badge/Visual_Studio-black?style=for-the-badge&logo=visualstudio" alt="Visual Studio">
+  <img src="https://img.shields.io/badge/Visual_Studio-black?style=for-the-badge&logo=git" alt="Visual Studio">
   <img src="https://img.shields.io/badge/C++-black?style=for-the-badge&logo=cplusplus" alt="C++">
   <img src="https://img.shields.io/badge/Bootstrap-black?style=for-the-badge&logo=bootstrap" alt="Bootstrap">
   <img src="https://img.shields.io/badge/MySQL-black?style=for-the-badge&logo=mysql" alt="MySQL">
