@@ -2,10 +2,8 @@
 <img align="right" height="210" src="https://media.tenor.com/nHBgEK6zEQMAAAAi/cat-gray.gif"  />
 
 <div align="left">
+
 Niecos Apostol
----
-  
-About Me
 ---
 shibal
 
