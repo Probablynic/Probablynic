@@ -68,9 +68,9 @@
   <img src="https://img.shields.io/badge/Dart-black?style=for-the-badge&logo=dart" alt="Dart">
   <img src="https://img.shields.io/badge/Flutter-black?style=for-the-badge&logo=flutter" alt="Flutter">
   <img src="https://img.shields.io/badge/R-black?style=for-the-badge&logo=r" alt="R">
-  <img src="https://img.shields.io/badge/RStudio-black?style=for-the-badge&logo=rstudio" alt="RStudio">
+  <img src="https://img.shields.io/badge/RStudio-black?style=for-the-badge&logo=r" alt="RStudio">
   <img src="https://img.shields.io/badge/SQLite-black?style=for-the-badge&logo=sqlite" alt="SQLite">
-  <img src="https://img.shields.io/badge/VS_Code-black?style=for-the-badge&logo=visualstudiocode" alt="VS Code">
+  <img src="https://img.shields.io/badge/VS_Code-black?style=for-the-badge&logo=git" alt="VS Code">
   <img src="https://img.shields.io/badge/Visual_Studio-black?style=for-the-badge&logo=visualstudio" alt="Visual Studio">
   <img src="https://img.shields.io/badge/C++-black?style=for-the-badge&logo=cplusplus" alt="C++">
   <img src="https://img.shields.io/badge/Bootstrap-black?style=for-the-badge&logo=bootstrap" alt="Bootstrap">
