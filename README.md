@@ -1,6 +1,14 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=110&section=header" width="100%">
 <img align="right" height="210" src="https://media.tenor.com/nHBgEK6zEQMAAAAi/cat-gray.gif"  />
 
+<img src="https://img.shields.io/badge/VS_Code-black?style=for-the-badge&logo=visualstudiocode&logoColor=007ACC" alt="VS Code">
+
+<img src="https://img.shields.io/badge/Visual_Studio-black?style=for-the-badge&logo=visualstudio&logoColor=5C2D91" alt="Visual Studio">
+
+<img src="https://img.shields.io/badge/CSS3-black?style=for-the-badge&logo=css3&logoColor=1572B6" alt="CSS3">
+
+<img src="https://img.shields.io/badge/C%23-black?style=for-the-badge&logo=csharp&logoColor=white" alt="C#">
+
 <div align="left">
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/laravel/laravel-original.svg" height="40" alt="laravel logo" />
 <img width="12" />
