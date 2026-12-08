@@ -1,10 +1,12 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=110&section=header" width="100%">
 <img align="right" height="210" src="https://media.tenor.com/nHBgEK6zEQMAAAAi/cat-gray.gif"  />
 
+<div align="center">
+
+# Niecos Apostol
+</div>
 <div align="left">
 
-Niecos Apostol
--
 Tech Stack
 -
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/laravel/laravel-original.svg" height="40" alt="laravel logo" />
