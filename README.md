@@ -83,6 +83,9 @@
   <img src="https://img.shields.io/badge/Bitbucket-black?style=for-the-badge&logo=bitbucket" alt="Bitbucket">
   <img src="https://img.shields.io/badge/Arduino-black?style=for-the-badge&logo=arduino" alt="Arduino">
   <img src="https://img.shields.io/badge/Figma-black?style=for-the-badge&logo=figma" alt="Figma">
+  <img src="https://img.shields.io/badge/shibal%20-black?style=for-the-badge&logo=git" alt="Para asa pud">
+  <img src="https://img.shields.io/badge/shibal%20-black?style=for-the-badge&logo=git" alt="Para asa pud">
+  <img src="https://img.shields.io/badge/shibal%20-black?style=for-the-badge&logo=git" alt="Para asa pud">
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=110&section=footer" width="100%">
