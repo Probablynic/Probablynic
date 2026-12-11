@@ -86,6 +86,8 @@
   <img src="https://img.shields.io/badge/shibal%20-black?style=for-the-badge&logo=git" alt="Para asa pud">
   <img src="https://img.shields.io/badge/shibal%20-black?style=for-the-badge&logo=git" alt="Para asa pud">
   <img src="https://img.shields.io/badge/shibal%20-black?style=for-the-badge&logo=git" alt="Para asa pud">
+  <img src="https://img.shields.io/badge/shibal%20-black?style=for-the-badge&logo=git" alt="Para asa pud">
+  <img src="https://img.shields.io/badge/shibal%20-black?style=for-the-badge&logo=git" alt="Para asa pud">
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=110&section=footer" width="100%">
